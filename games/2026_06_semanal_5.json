@@ -1,0 +1,30 @@
+{
+  "id": "8a6c3410-1e29-4347-9821-68c0b4a863c2",
+  "title": "2026 - Semanal 5",
+  "type": "Semanal",
+  "difficulty": "Fácil",
+  "mystery": "Un concepto abstracto",
+  "showMystery": false,
+  "notes": "",
+  "startDate": "2026-12-18",
+  "googleFormLink": "https://forms.gle/VVMt2tku3YKPMQsSA",
+  "formEntryId": "",
+  "clues": [
+    {
+      "type": "text",
+      "content": " Nuestras vidas son los ríos \\n que van a dar en la mar, \\n que es el morir, \\n allí van los señoríos \\n derechos a se acabar \\n y consumir; \\n allí los ríos caudales, \\n allí los otros medianos \\n y más chicos, \\n y llegados, son iguales \\n los que viven por sus manos \\n y los ricos. ",
+      "text": null,
+      "publishDate": "2026-12-18T18:00"
+    }
+  ],
+  "isSolved": false,
+  "endDate": "",
+  "solution": "",
+  "winner": "",
+  "winnerId": "",
+  "explanation": "",
+  "winnerExplanation": "",
+  "bibliography": "",
+  "utd": 168,
+  "lastUpdated": "2026-12-19T17:21:44.072Z"
+}
