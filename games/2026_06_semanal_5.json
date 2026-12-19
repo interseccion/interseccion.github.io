@@ -1,30 +1,49 @@
 {
-  "id": "8a6c3410-1e29-4347-9821-68c0b4a863c2",
+  "id": "2026_06_semanal_5",
   "title": "2026 - Semanal 5",
   "type": "Semanal",
   "difficulty": "Fácil",
   "mystery": "Un concepto abstracto",
   "showMystery": false,
-  "notes": "",
-  "startDate": "2026-12-18",
+  "notes": "De verdad, que no es tan complicado... Este lo he puesto ridículamente fácil. ¡Suerte y feliz Navidad! Pistas los viernes a las 16:30.",
+  "startDate": "2026-12-11",
   "googleFormLink": "https://forms.gle/VVMt2tku3YKPMQsSA",
   "formEntryId": "",
   "clues": [
     {
-      "type": "text",
-      "content": " Nuestras vidas son los ríos \\n que van a dar en la mar, \\n que es el morir, \\n allí van los señoríos \\n derechos a se acabar \\n y consumir; \\n allí los ríos caudales, \\n allí los otros medianos \\n y más chicos, \\n y llegados, son iguales \\n los que viven por sus manos \\n y los ricos. ",
+      "type": "interactive",
+      "content": "<style>\n*{margin:0;padding:0;box-sizing:border-box;}\nbody{padding:24px;background:#111827;color:#e5e7eb;font-family:Inter,sans-serif;display:flex;align-items:center;justify-content:center;}\n</style>\n<body><p>Nuestras vidas son los ríos<br>que van a dar en la mar,<br>que es el morir,<br>allí van los señoríos<br>derechos a se acabar<br>y consumir;<br>allí los ríos caudales,<br>allí los otros medianos<br>y más chicos,<br>y llegados, son iguales<br>los que viven por sus manos<br>y los ricos. </p></body>",
       "text": null,
-      "publishDate": "2026-12-18T18:00"
+      "publishDate": "2026-12-11T16:30",
+      "minHeight": 200
+    },
+    {
+      "type": "image",
+      "content": "https://raw.githubusercontent.com/interseccion/archivos/refs/heads/main/2026/6pista2.png",
+      "text": null,
+      "publishDate": "2026-12-18T16:30"
+    },
+    {
+      "type": "image",
+      "content": "https://raw.githubusercontent.com/interseccion/archivos/refs/heads/main/2026/6pista3.png",
+      "text": null,
+      "publishDate": "2026-12-25T16:30"
+    },
+    {
+      "type": "image",
+      "content": "https://raw.githubusercontent.com/interseccion/archivos/refs/heads/main/2026/6pista4.png",
+      "text": null,
+      "publishDate": "2027-01-01T16:30"
     }
   ],
   "isSolved": false,
   "endDate": "",
-  "solution": "",
+  "solution": "El tiempo",
   "winner": "",
   "winnerId": "",
-  "explanation": "",
+  "explanation": "1. La Copla III, de Jorge Manrique, habla de la fugacidad de la vida, de lo rápido que pasa el tiempo (de hecho trata el tópico literario del tempus fugit).\n2. « La persistencia de la memoria » es probablemente el cuadro más conocido de Salvador Dalí, representado en esta fotografía. En ese cuadro podemos ver varios relojes derritiéndose.\n3. El tempo es la « velocidad » a la que ha de interpretarse una partitura. Además, tempo es el italiano para tiempo.\n4. Es un mapa del tiempo.",
   "winnerExplanation": "",
-  "bibliography": "",
+  "bibliography": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcgx488\n\nPor Allan warren - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/9583190\n\nhttps://s3.amazonaws.com/halleonard-pagepreviews/UG_48e08c7100129af6.png\n\nhttps://img2.rtve.es/im/16559466/?w=900",
   "utd": 168,
-  "lastUpdated": "2026-12-19T17:21:44.072Z"
+  "lastUpdated": "2026-12-19T17:45:05.763Z"
 }
