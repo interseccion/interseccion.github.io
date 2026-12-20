@@ -4,7 +4,7 @@
   "type": "Semanal",
   "difficulty": "Fácil",
   "mystery": "Un concepto abstracto",
-  "showMystery": false,
+  "showMystery": true,
   "notes": "De verdad, que no es tan complicado... Este lo he puesto ridículamente fácil. ¡Suerte y feliz Navidad! Pistas los viernes a las 16:30.",
   "startDate": "2026-12-11",
   "googleFormLink": "https://forms.gle/VVMt2tku3YKPMQsSA",
