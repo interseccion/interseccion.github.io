@@ -4,7 +4,7 @@
   "type": "Semanal",
   "difficulty": "Medio",
   "mystery": "Un animal",
-  "showMystery": false,
+  "showMystery": true,
   "notes": "¡Hola, buen comienzo de curso! Volvemos con fuerza... Pistas los viernes a las seis.",
   "startDate": "2026-09-11",
   "googleFormLink": "https://forms.gle/VVMt2tku3YKPMQsSA",
